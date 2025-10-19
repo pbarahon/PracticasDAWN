@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<head> <!--Parte que no aparece en la página web: Icono, titulo-->
+<!-- meta viene de metadata-->
+	<meta charset="UTF-8"> <!--Reconocer tildes, caracteres especiales, etc. Muchos software lo hacen automáticamente-->
+	<meta charset="UTF-16"> <!--Lenguajes de escritura de derecha a izquierda-->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- se utiliza para que la página al desplegarse sea responsive. Se adapte al tamaño de la pantalla-->
+	
+	<meta http-equiv="refresh" content="10"> <!--Actualiza el documento cada 10 segundos-->
+	
+	<!-- Palabras clave para motores de busqueda-->
+	<meta=name "keywords" content="HTML, CSS, JavaScript">
+	<meta=name "author" content="Pedro">
+	
+	<title>Practica de JavaScript</title> <!-- titulo al lado del icono de la pestaña-->
+	
+	
+	<!-- el error base de toda página web es la ruta -->
+	
+	<link rel="stylesheet" href="estilos.css">
+	<link rel="icon" type="assets/img/Pokemon/Snorlax.ico">
+</head>
+
+<body>
+	<a href = "assets/page/practica_Texto.html">Pagina Nueva</a><!--Permite hacer hipervinculos-->
+	<ol> <!--Ordered list-->
+		<li>
+			<a href = "assets/page/practica_Texto.html">Practica de etiqueta de texto
+			</a>
+		</li>
+		<li>
+			<a href = "assets/page/practica_Audio.html">Practica de etiqueta de audio
+			</a>
+		</li>
+		<li>
+			<a href = "assets/page/practica_Video.html">Practica de etiqueta de video
+			</a>
+		</li>
+		<li>
+			<a href = "assets/page/practica_Tablas.html">Practica de etiqueta de tablas
+			</a>
+		</li>
+		<li>
+			<a href = "assets/page/practica_Listas.html">Practica de etiqueta de listas
+			</a>
+		</li>
+		<li>
+			<a href = "assets/page/practica_Imagenes.html">Practica de etiqueta de imagenes
+			</a>
+		</li>
+		<li>
+			<a href = "assets/page/practica_JavaScript.html">Practica de etiqueta de JavaScript
+			</a>
+		</li>
+		<li>
+			<a href = "assets/page/practica_CSS.html">Practica de etiqueta de CSS
+		</li>
+		<li>
+			<a href = "assets/page/practica_MenuVertical.html">Practica de etiqueta de Menu Vertical
+			</a>
+		</li>
+		<li>
+			<a href = "assets/page/practica_MenuHorizontal.html">Practica de etiqueta de Menu Horizontal
+			</a>
+		</li>
+		<li>
+			<a href = "assets/page/practica_Texto.html">Practica de etiqueta de texto
+			</a>
+		</li>
+		<li>
+			<a href = "assets/page/practica_Texto.html">Practica de etiqueta de texto
+			</a>
+		</li>
+		<li>
+			<a href = "assets/page/practica_Texto.html">Practica de etiqueta de texto
+			</a>
+		</li>
+		<li>
+			<a href = "assets/page/practica_Texto.html">Practica de etiqueta de texto
+			</a>
+		</li>
+
+	</ol>
+	
+	<!-- Practica JavaScript -->
+	
+	<main>
+	<h1>Practica de JavaScript</h1>
+	<p>
+	Variable:
+	var = forma antigua, solia soportar todo tipo -Global
+	lat = una forma moderna - Local
+	const  = Es una constante
+	
+	La lógica y el comportamiento.
+	Para trabajar tenemos 3 formas:
+	1.- Interno
+	2.- Externo
+	3´- Embebido
+	</p>
+	
+	<p id="MensajeID1"> 1.- Este es un texto en HTML ()original </p>
+	</main>
+	
+	<script>
+		const NewMensaje = document.getElementbyId("MensajeId1")
+		NewMensaje.textContent = "1.- Este es un texto en HTML (Modificado)"
+	</script>
+</body>
